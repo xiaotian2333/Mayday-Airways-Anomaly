@@ -9,8 +9,7 @@
 ---
 
 > [!NOTE]
-> 本仓库 fork 自 [AnomalyNTE/Anomaly](https://github.com/AnomalyNTE/Anomaly)
-> （AGPL-3.0）。改造进度与计划见 [`docs/mayday-roadmap.md`](docs/mayday-roadmap.md)。
+> 本仓库仅在游戏Demo阶段短暂活跃，现已停止维护，欢迎接手或使用其他mod管理器
 
 ## 定位
 
